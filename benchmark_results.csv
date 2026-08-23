@@ -1,0 +1,5 @@
+program,unoptimized_instructions,optimized_instructions,unoptimized_time,optimized_time,speedup,bytecode_reduction
+small,4,2,0.12401710,0.10040950,1.2351,50.00
+medium,6,2,0.11615810,0.11149690,1.0418,66.67
+large,18,2,0.13067550,0.11354750,1.1508,88.89
+larger,24,2,0.13598370,0.10096690,1.3468,91.67
