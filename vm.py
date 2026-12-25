@@ -21,7 +21,7 @@ class Frame:
 
 class VirtualMachine:
 
-    def __init__(self, functions=None):
+    def __init__(self, functions=None, output=print):
 
         self.stack = []
 
@@ -30,6 +30,10 @@ class VirtualMachine:
             if functions is not None
             else {}
         )
+
+        # Keep ordinary program output unchanged, while allowing benchmarks
+        # and embedding callers to provide a controlled output sink.
+        self.output = output
 
         self.frames = []
 
@@ -232,7 +236,7 @@ class VirtualMachine:
 
                     value = self.stack.pop()
 
-                    print(value)
+                    self.output(value)
 
                 # ----------------------------
                 # JUMP

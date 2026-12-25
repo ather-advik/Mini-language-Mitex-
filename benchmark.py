@@ -40,8 +40,11 @@ def measure(program, repetitions=1000):
 
     for _ in range(repetitions):
 
+        # Exclude terminal I/O from execution-time measurements. The VM's
+        # default output remains print for normal program execution.
         vm = VirtualMachine(
-            program["functions"]
+            program["functions"],
+            output=lambda _value: None,
         )
 
         vm.run(

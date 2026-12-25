@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Mitex mini language and stack VM"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software. AI assistance was used; review authorship before formal citation."
